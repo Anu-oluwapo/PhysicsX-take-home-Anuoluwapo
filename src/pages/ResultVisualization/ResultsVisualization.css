@@ -1,7 +1,24 @@
+/* src/pages/ResultVisualization/ResultsVisualization.css */
 .container {
   padding: 20px;
+  max-width: 1100px;
+  margin: 0 auto;
 }
 
 .grid {
-  margin: 20px auto;
+  margin: 10px auto;
+}
+.controls {
+  margin-top: 15px;
+  text-align: center;
+}
+button {
+  margin: 0 5px;
+  padding: 8px 16px;
+  font-size: 16px;
+  cursor: pointer;
+}
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
 }

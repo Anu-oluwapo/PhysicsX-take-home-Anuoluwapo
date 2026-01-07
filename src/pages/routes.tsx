@@ -16,3 +16,6 @@ export const routes: RouteObject[] = [
 ];
 
 export default routes;
+
+// Routes use lazy loading so pages are code-split; the route helper returns
+// a component shape compatible with react-router's lazy option.
